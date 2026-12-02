@@ -50,20 +50,20 @@
 /* 1 · the frame never moves and never scales */
 .wcard__frame{
   position:relative;aspect-ratio:16/10;overflow:hidden;
-  border:1px solid rgba(195,203,216,.12);background:var(--navy);
+  border:1px solid rgba(239,234,219,.12);background:var(--navy);
   touch-action:pan-y;cursor:grab;
   transition:border-color var(--mo-image) var(--ease-dev);
 }
 .wcard__frame:active{cursor:grabbing}
 .wcard:hover .wcard__frame,
-.wcard:focus-visible .wcard__frame{border-color:rgba(143,216,238,.28)}
+.wcard:focus-visible .wcard__frame{border-color:rgba(200,255,61,.28)}
 
 /* 2 · the photo stack, inset like a print in its mount so the two
       photos behind can actually be seen when the stack fans */
 .wstack{position:absolute;inset:12px}
 .wslide{
   position:absolute;inset:0;margin:0;overflow:hidden;
-  background:var(--navy-2);border:1px solid rgba(195,203,216,.1);
+  background:var(--navy-2);border:1px solid rgba(239,234,219,.1);
   transform-origin:50% 100%;
 }
 .wslide img{
@@ -100,7 +100,7 @@
 .wcard__shot{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
   color:var(--gunmetal-dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .wcard__rule{position:relative;flex:1;min-width:40px;height:1px;
-  background:rgba(195,203,216,.16)}
+  background:rgba(239,234,219,.16)}
 .wcard__rule i{
   position:absolute;inset:0;display:block;background:var(--cyan);opacity:.7;
   transform-origin:0 50%;transform:scaleX(.3334);
@@ -109,10 +109,10 @@
 .wcard__nav{display:flex;gap:4px}
 .wcard__nav button{
   width:26px;height:26px;display:grid;place-items:center;border-radius:50%;
-  border:1px solid rgba(195,203,216,.16);
+  border:1px solid rgba(239,234,219,.16);
   transition:border-color var(--mo-ui) var(--ease-dev),
              background var(--mo-ui) var(--ease-dev),opacity var(--mo-ui) linear}
-.wcard__nav button:hover{border-color:var(--hair-strong);background:rgba(143,216,238,.06)}
+.wcard__nav button:hover{border-color:var(--hair-strong);background:rgba(200,255,61,.06)}
 .wcard__nav button[disabled]{opacity:.28;pointer-events:none}
 .wcard__nav svg{width:11px;height:11px;fill:none;stroke:var(--silver);stroke-width:1.4}
 
@@ -126,27 +126,27 @@
 .wcard__tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 1.3rem;padding:0;list-style:none}
 .wcard__tags li{
   font-size:.63rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gunmetal);
-  border:1px solid rgba(195,203,216,.13);padding:5px 10px;border-radius:999px}
+  border:1px solid rgba(239,234,219,.13);padding:5px 10px;border-radius:999px}
 .wcard__tags li.client{color:var(--champagne);border-color:rgba(217,201,166,.32)}
 .wcard dl{display:grid;gap:.85rem;margin:0 0 1.5rem}
 .wcard dt{
   font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;
   color:var(--gunmetal-dim);margin-bottom:.28rem}
-.wcard dd{margin:0;font-size:.93rem;line-height:1.62;color:#A2ADBB;max-width:54ch}
+.wcard dd{margin:0;font-size:.93rem;line-height:1.62;color:#D9D4C4;max-width:54ch}
 .wcard__link{align-self:start}
 
 /* the agent that fits this business */
 .wagent{position:relative;margin:0 0 1.6rem;padding:1rem 1.1rem 1rem 1.2rem;
-  border:1px solid rgba(143,216,238,.14);border-radius:14px;
-  background:linear-gradient(135deg,rgba(143,216,238,.05),rgba(143,216,238,0) 60%);
+  border:1px solid rgba(200,255,61,.14);border-radius:14px;
+  background:linear-gradient(135deg,rgba(200,255,61,.05),rgba(200,255,61,0) 60%);
   box-shadow:inset 0 1px 0 rgba(232,237,245,.05);max-width:58ch}
 .wagent__k{display:flex;align-items:center;gap:.55rem;margin:0 0 .45rem;
   font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gunmetal)}
 .wagent__k b{font-family:var(--serif);font-weight:400;font-size:1rem;letter-spacing:0;
   text-transform:none;color:var(--paper)}
 .wagent__k i{width:7px;height:7px;border-radius:50%;background:var(--cyan);
-  box-shadow:0 0 0 0 rgba(143,216,238,.5);animation:agentPulse 2.4s var(--ease) infinite}
-@keyframes agentPulse{0%{box-shadow:0 0 0 0 rgba(143,216,238,.45)}70%,100%{box-shadow:0 0 0 7px rgba(143,216,238,0)}}
+  box-shadow:0 0 0 0 rgba(200,255,61,.5);animation:agentPulse 2.4s var(--ease) infinite}
+@keyframes agentPulse{0%{box-shadow:0 0 0 0 rgba(200,255,61,.45)}70%,100%{box-shadow:0 0 0 7px rgba(200,255,61,0)}}
 .wagent__job{margin:0 0 .6rem;font-size:.9rem;color:var(--silver)}
 .wagent ul{margin:0;padding:0;list-style:none;display:grid;gap:.35rem}
 .wagent li{position:relative;padding-left:1rem;font-size:.84rem;line-height:1.55;color:#97A2B1}
@@ -199,7 +199,7 @@
   --p:0;                                   /* proximity, written by the rAF loop */
   position:relative;display:block;padding:0;margin:0;
   aspect-ratio:16/10;overflow:hidden;text-align:left;
-  border:1px solid rgba(195,203,216,.08);background:var(--navy-2);
+  border:1px solid rgba(239,234,219,.08);background:var(--navy-2);
   opacity:calc(.04 + var(--p) * .96);
   filter:blur(calc((1 - var(--p)) * 8px)) grayscale(calc(1 - var(--p)));
   cursor:pointer;
@@ -211,20 +211,20 @@
 .sheet__item figcaption{
   position:absolute;left:0;right:0;bottom:0;padding:10px 12px;
   display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;
-  background:linear-gradient(180deg,transparent,rgba(4,8,15,.92));
+  background:linear-gradient(180deg,transparent,rgba(10,17,40,.92));
   opacity:var(--p);
   font-size:.6rem;letter-spacing:calc(.08em - var(--p) * .06em);
   text-transform:uppercase;color:var(--paper);white-space:nowrap;overflow:hidden;
 }
 .sheet__item figcaption b{font-weight:400}
 .sheet__item figcaption span{color:var(--champagne);font-variant-numeric:tabular-nums}
-.sheet__item[data-active]{border-color:rgba(143,216,238,.34)}
+.sheet__item[data-active]{border-color:rgba(200,255,61,.34)}
 .sheet__item:focus-visible{outline:1px solid var(--cyan);outline-offset:3px}
 
 /* the frame that flies from the sheet down into its row */
 .flip{
   position:fixed;z-index:70;margin:0;overflow:hidden;pointer-events:none;
-  border:1px solid rgba(143,216,238,.34);background:var(--navy-2);
+  border:1px solid rgba(200,255,61,.34);background:var(--navy-2);
   transform-origin:0 0;will-change:transform,opacity;
 }
 .flip img{width:100%;height:100%;object-fit:cover;object-position:top center}
