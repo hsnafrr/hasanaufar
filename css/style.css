@@ -491,7 +491,7 @@ html,body{overflow-x:hidden}
 .plan__price{font-family:var(--serif);font-size:clamp(2.6rem,3.6vw,3.4rem);line-height:1;color:var(--ink);margin:0;letter-spacing:-.03em}
 .plan__price span{font-size:.45em;vertical-align:.9em;margin-right:2px}
 .plan__was{font-size:.78rem;color:#8A8C99;margin:.6rem 0 1rem}
-.plan__was s{text-decoration-thickness:1px}
+.plan__was b{font-weight:500;color:#6B6E7E}
 .plan__for{font-size:.93rem;color:#2A2F45;min-height:3.2em}
 .plan__list{list-style:none;padding:0;margin:.4rem 0 1.8rem;flex:1}
 .plan__list li{position:relative;padding:.5rem 0 .5rem 1.4rem;font-size:.88rem;border-top:1px solid rgba(10,17,40,.07)}
