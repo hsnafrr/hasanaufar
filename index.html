@@ -54,8 +54,16 @@
     <a href="#services">Services</a>
     <a href="#pricing">Pricing</a>
     <a class="nav__book" href="#booking">Book a build</a>
+    <button class="nav__burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
   </nav>
 </header>
+<div class="mnav" id="mnav" hidden>
+  <nav aria-label="Mobile">
+    <a href="#top">Home</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#work">Work</a><a href="#agents">AI Agents</a><a href="#growth">Growth</a><a href="#services">Services</a><a href="#ugc">UGC</a><a href="#contact">Contact</a>
+    <a class="btn btn--solid" href="#booking">Book a build</a>
+  </nav>
+</div>
+<a class="totop" href="#top" aria-label="Back to home">&uarr;</a>
 
 <main id="top">
 
@@ -206,6 +214,137 @@
         </button>
       </div>
       <p class="player__cap"><span>story.mp4</span><span id="storyTime">00:42</span></p>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ============ PRICING ============ -->
+<section class="section pricing" id="pricing" aria-labelledby="priceTitle">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">$</span> Pricing</p>
+    <h2 class="h2 rv" id="priceTitle">Agency-grade systems.<br>Studio-sized invoices.</h2>
+    <p class="lede rv" style="margin-top:1.4rem">Built and run from Indonesia, priced in USD. You get the same stack a western agency quotes five figures for &mdash; CRM, booking engine, automations, AI agent &mdash; at a fraction of it. The agency price shown is what a typical agency charges for the same scope.</p>
+
+    <div class="why rv">
+      <p class="why__lead">There are thousands of web designers. Here is what you get from Farnsher that a template, a freelancer marketplace or a big agency won't give you:</p>
+      <ol class="why__list">
+        <li><b>A system, not a brochure.</b> Website, booking, CRM, POS, dashboards and automations built as one connected stack &mdash; not five SaaS subscriptions glued together.</li>
+        <li><b>AI agents included, not upsold.</b> An assistant trained on your own documents answers customers and staff &mdash; most agencies don't build this at any price.</li>
+        <li><b>You own everything.</b> Code, domain, data and accounts are in your name. No platform lock-in, no monthly fee just to keep your own site online.</li>
+        <li><b>Built for revenue, measured in bookings.</b> Pixel, Conversions API, SEO and ads are wired from day one, and reported as cost per booking &mdash; not likes.</li>
+        <li><b>One builder, start to finish.</b> The person you talk to designs, codes, deploys and supports it. No account managers, no hand-offs, replies within hours.</li>
+        <li><b>Live in days, priced like a studio.</b> Brand site in 4&ndash;7 days, full systems in 2&ndash;4 weeks, at 10&ndash;20% of a western agency quote.</li>
+      </ol>
+    </div>
+
+    <div class="plans">
+      <article class="plan rv">
+        <p class="plan__tier">01 &middot; Launch</p>
+        <p class="plan__price"><span>$</span>250</p>
+        <p class="plan__was">Agency price: <b>$1,500</b></p>
+        <p class="plan__for">A brand site that makes you look like the real deal on day one.</p>
+        <ul class="plan__list">
+          <li>Up to 3 pages, mobile-first</li>
+          <li>Copywriting &amp; positioning</li>
+          <li>WhatsApp / email contact CTA</li>
+          <li>Basic SEO &amp; Google indexing</li>
+          <li>Deploy, domain &amp; SSL setup</li>
+          <li>Delivery in 4&ndash;7 days</li>
+        </ul>
+        <a class="btn plan__cta" href="#booking" data-plan="Launch ($250)">Start with Launch</a>
+      </article>
+
+      <article class="plan rv">
+        <p class="plan__tier">02 &middot; Growth</p>
+        <p class="plan__price"><span>$</span>500</p>
+        <p class="plan__was">Agency price: <b>$4,500</b></p>
+        <p class="plan__for">A site that books, captures and follows up on its own.</p>
+        <ul class="plan__list">
+          <li>Everything in Launch, up to 7 pages</li>
+          <li>Booking / reservation flow (no commission)</li>
+          <li>Lead capture &rarr; WhatsApp or Sheets</li>
+          <li>Analytics, Pixel &amp; conversion events</li>
+          <li>Local SEO &amp; Google Business setup</li>
+          <li>2 languages</li>
+        </ul>
+        <a class="btn plan__cta" href="#booking" data-plan="Growth ($500)">Choose Growth</a>
+      </article>
+
+      <article class="plan plan--hot rv">
+        <p class="plan__badge">Most chosen</p>
+        <p class="plan__tier">03 &middot; Business System</p>
+        <p class="plan__price"><span>$</span>1,000</p>
+        <p class="plan__was">Agency price: <b>$12,000</b></p>
+        <p class="plan__for">Website + the back office it plugs into.</p>
+        <ul class="plan__list">
+          <li>Everything in Growth</li>
+          <li>CRM: customers, bookings, pipeline</li>
+          <li>Admin dashboard: revenue &amp; occupancy</li>
+          <li>Storefront or catalogue with payments</li>
+          <li>3 automated workflows (reminders, reviews, upsells)</li>
+          <li>30 days of support after launch</li>
+        </ul>
+        <a class="btn btn--solid plan__cta" href="#booking" data-plan="Business System ($1,000)">Build my system</a>
+      </article>
+
+      <article class="plan rv">
+        <p class="plan__tier">04 &middot; Full Operations</p>
+        <p class="plan__price"><span>$</span>2,250</p>
+        <p class="plan__was">Agency price: <b>$35,000</b></p>
+        <p class="plan__for">The complete operating system for a multi-location business.</p>
+        <ul class="plan__list">
+          <li>Everything in Business System</li>
+          <li>Channel integrations (Booking.com, Airbnb, marketplaces)</li>
+          <li>AI agent trained on your own documents</li>
+          <li>Staff portal: tasks, roles, internal comms</li>
+          <li>Multi-branch / multi-property setup</li>
+          <li>Unlimited workflows &middot; 60 days support</li>
+        </ul>
+        <a class="btn plan__cta" href="#booking" data-plan="Full Operations ($2,250)">Talk about Full Ops</a>
+      </article>
+    </div>
+    <p class="small plan__note">Pay 50% to start, 50% on launch. Business System and Full Operations can be split into 3 monthly installments.</p>
+
+    <div class="alc">
+      <div class="alc__head">
+        <h3 class="h3">&Agrave; la carte</h3>
+        <p class="small">Need one piece, or adding to a package? Every item is priced on its own.</p>
+      </div>
+      <div class="alc__grid">
+        <div class="alc__group"><p class="alc__cat">Website</p><dl>
+          <div><dt>Landing page (single, conversion-focused)</dt><dd>$150</dd></div>
+          <div><dt>Extra page</dt><dd>$40</dd></div>
+          <div><dt>Extra language</dt><dd>$90</dd></div>
+          <div><dt>SEO setup (technical + local)</dt><dd>$120</dd></div>
+          <div><dt>Redesign of an existing site</dt><dd>from $220</dd></div>
+        </dl></div>
+        <div class="alc__group"><p class="alc__cat">Booking &amp; commerce</p><dl>
+          <div><dt>Booking / reservation engine</dt><dd>$180</dd></div>
+          <div><dt>Online storefront / catalogue</dt><dd>$350</dd></div>
+          <div><dt>Payment gateway (Stripe, PayPal, Midtrans)</dt><dd>$120</dd></div>
+          <div><dt>Channel integration (Booking.com, Airbnb&hellip;)</dt><dd>$300</dd></div>
+          <div><dt>Product configurator</dt><dd>$250</dd></div>
+        </dl></div>
+        <div class="alc__group"><p class="alc__cat">Systems &amp; AI</p><dl>
+          <div><dt>CRM build</dt><dd>$450</dd></div>
+          <div><dt>Revenue / ops dashboard</dt><dd>$250</dd></div>
+          <div><dt>Client portal</dt><dd>$400</dd></div>
+          <div><dt>POS / internal tool</dt><dd>$500</dd></div>
+          <div><dt>AI agent on your documents</dt><dd>$350</dd></div>
+          <div><dt>Automated workflow (per flow)</dt><dd>$90</dd></div>
+          <div><dt>WhatsApp integration</dt><dd>$90</dd></div>
+        </dl></div>
+        <div class="alc__group"><p class="alc__cat">Growth &amp; ongoing</p><dl>
+          <div><dt>Pixel + Conversions API setup</dt><dd>$150</dd></div>
+          <div><dt>Ads setup &amp; management</dt><dd>$250/mo</dd></div>
+          <div><dt>UGC video (per video)</dt><dd>$60</dd></div>
+          <div><dt>Hosting, updates &amp; security</dt><dd>$49/mo</dd></div>
+          <div><dt>Feature development retainer</dt><dd>$199/mo</dd></div>
+          <div><dt>Monthly strategy &amp; reporting call</dt><dd>$99/mo</dd></div>
+        </dl></div>
+      </div>
     </div>
   </div>
 </section>
@@ -571,125 +710,6 @@
 
 <hr class="rule">
 
-<!-- ============ PRICING ============ -->
-<section class="section pricing" id="pricing" aria-labelledby="priceTitle">
-  <div class="wrap">
-    <p class="eyebrow"><span class="num">$</span> Pricing</p>
-    <h2 class="h2 rv" id="priceTitle">Agency-grade systems.<br>Studio-sized invoices.</h2>
-    <p class="lede rv" style="margin-top:1.4rem">Built and run from Indonesia, priced in USD. You get the same stack a western agency quotes five figures for &mdash; CRM, booking engine, automations, AI agent &mdash; at a fraction of it. The agency price shown is what a typical agency charges for the same scope.</p>
-
-    <div class="plans">
-      <article class="plan rv">
-        <p class="plan__tier">01 &middot; Launch</p>
-        <p class="plan__price"><span>$</span>250</p>
-        <p class="plan__was">Agency price: <b>$1,500</b></p>
-        <p class="plan__for">A brand site that makes you look like the real deal on day one.</p>
-        <ul class="plan__list">
-          <li>Up to 3 pages, mobile-first</li>
-          <li>Copywriting &amp; positioning</li>
-          <li>WhatsApp / email contact CTA</li>
-          <li>Basic SEO &amp; Google indexing</li>
-          <li>Deploy, domain &amp; SSL setup</li>
-          <li>Delivery in 4&ndash;7 days</li>
-        </ul>
-        <a class="btn plan__cta" href="#booking" data-plan="Launch ($250)">Start with Launch</a>
-      </article>
-
-      <article class="plan rv">
-        <p class="plan__tier">02 &middot; Growth</p>
-        <p class="plan__price"><span>$</span>500</p>
-        <p class="plan__was">Agency price: <b>$4,500</b></p>
-        <p class="plan__for">A site that books, captures and follows up on its own.</p>
-        <ul class="plan__list">
-          <li>Everything in Launch, up to 7 pages</li>
-          <li>Booking / reservation flow (no commission)</li>
-          <li>Lead capture &rarr; WhatsApp or Sheets</li>
-          <li>Analytics, Pixel &amp; conversion events</li>
-          <li>Local SEO &amp; Google Business setup</li>
-          <li>2 languages</li>
-        </ul>
-        <a class="btn plan__cta" href="#booking" data-plan="Growth ($500)">Choose Growth</a>
-      </article>
-
-      <article class="plan plan--hot rv">
-        <p class="plan__badge">Most chosen</p>
-        <p class="plan__tier">03 &middot; Business System</p>
-        <p class="plan__price"><span>$</span>1,000</p>
-        <p class="plan__was">Agency price: <b>$12,000</b></p>
-        <p class="plan__for">Website + the back office it plugs into.</p>
-        <ul class="plan__list">
-          <li>Everything in Growth</li>
-          <li>CRM: customers, bookings, pipeline</li>
-          <li>Admin dashboard: revenue &amp; occupancy</li>
-          <li>Storefront or catalogue with payments</li>
-          <li>3 automated workflows (reminders, reviews, upsells)</li>
-          <li>30 days of support after launch</li>
-        </ul>
-        <a class="btn btn--solid plan__cta" href="#booking" data-plan="Business System ($1,000)">Build my system</a>
-      </article>
-
-      <article class="plan rv">
-        <p class="plan__tier">04 &middot; Full Operations</p>
-        <p class="plan__price"><span>$</span>2,250</p>
-        <p class="plan__was">Agency price: <b>$35,000</b></p>
-        <p class="plan__for">The complete operating system for a multi-location business.</p>
-        <ul class="plan__list">
-          <li>Everything in Business System</li>
-          <li>Channel integrations (Booking.com, Airbnb, marketplaces)</li>
-          <li>AI agent trained on your own documents</li>
-          <li>Staff portal: tasks, roles, internal comms</li>
-          <li>Multi-branch / multi-property setup</li>
-          <li>Unlimited workflows &middot; 60 days support</li>
-        </ul>
-        <a class="btn plan__cta" href="#booking" data-plan="Full Operations ($2,250)">Talk about Full Ops</a>
-      </article>
-    </div>
-    <p class="small plan__note">Pay 50% to start, 50% on launch. Business System and Full Operations can be split into 3 monthly installments.</p>
-
-    <div class="alc">
-      <div class="alc__head">
-        <h3 class="h3">&Agrave; la carte</h3>
-        <p class="small">Need one piece, or adding to a package? Every item is priced on its own.</p>
-      </div>
-      <div class="alc__grid">
-        <div class="alc__group"><p class="alc__cat">Website</p><dl>
-          <div><dt>Landing page (single, conversion-focused)</dt><dd>$150</dd></div>
-          <div><dt>Extra page</dt><dd>$40</dd></div>
-          <div><dt>Extra language</dt><dd>$90</dd></div>
-          <div><dt>SEO setup (technical + local)</dt><dd>$120</dd></div>
-          <div><dt>Redesign of an existing site</dt><dd>from $220</dd></div>
-        </dl></div>
-        <div class="alc__group"><p class="alc__cat">Booking &amp; commerce</p><dl>
-          <div><dt>Booking / reservation engine</dt><dd>$180</dd></div>
-          <div><dt>Online storefront / catalogue</dt><dd>$350</dd></div>
-          <div><dt>Payment gateway (Stripe, PayPal, Midtrans)</dt><dd>$120</dd></div>
-          <div><dt>Channel integration (Booking.com, Airbnb&hellip;)</dt><dd>$300</dd></div>
-          <div><dt>Product configurator</dt><dd>$250</dd></div>
-        </dl></div>
-        <div class="alc__group"><p class="alc__cat">Systems &amp; AI</p><dl>
-          <div><dt>CRM build</dt><dd>$450</dd></div>
-          <div><dt>Revenue / ops dashboard</dt><dd>$250</dd></div>
-          <div><dt>Client portal</dt><dd>$400</dd></div>
-          <div><dt>POS / internal tool</dt><dd>$500</dd></div>
-          <div><dt>AI agent on your documents</dt><dd>$350</dd></div>
-          <div><dt>Automated workflow (per flow)</dt><dd>$90</dd></div>
-          <div><dt>WhatsApp integration</dt><dd>$90</dd></div>
-        </dl></div>
-        <div class="alc__group"><p class="alc__cat">Growth &amp; ongoing</p><dl>
-          <div><dt>Pixel + Conversions API setup</dt><dd>$150</dd></div>
-          <div><dt>Ads setup &amp; management</dt><dd>$250/mo</dd></div>
-          <div><dt>UGC video (per video)</dt><dd>$60</dd></div>
-          <div><dt>Hosting, updates &amp; security</dt><dd>$49/mo</dd></div>
-          <div><dt>Feature development retainer</dt><dd>$199/mo</dd></div>
-          <div><dt>Monthly strategy &amp; reporting call</dt><dd>$99/mo</dd></div>
-        </dl></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<hr class="rule">
-
 <!-- ============ 07 · STUDIO ============ -->
 <section class="section studio" id="studio" aria-labelledby="studioTitle">
   <div class="wrap">
@@ -812,5 +832,12 @@
 <script src="js/main.js" defer></script>
 <script src="js/works.js" defer></script>
 <script src="js/growth.js" defer></script>
+<script>
+(()=>{const b=document.getElementById('navBurger'),m=document.getElementById('mnav');
+const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);b.classList.toggle('is-open',o);document.body.style.overflow=o?'hidden':''};
+b.addEventListener('click',()=>set(m.hidden));m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+const t=document.querySelector('.totop');addEventListener('scroll',()=>t.classList.toggle('on',scrollY>900),{passive:true});})();
+</script>
 </body>
 </html>

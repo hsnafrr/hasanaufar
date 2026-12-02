@@ -2,6 +2,39 @@
    `client: true` marks paid client work (vs. self-initiated portfolio builds). */
 window.PROJECTS = [
   {
+    "slug": "lumbung",
+    "name": "Lumbung — Operating System",
+    "sector": "Inventory, purchasing & POS · two stores",
+    "url": "https://lumbung-stok.vercel.app/",
+    "client": true,
+    "stack": ["Stock cards", "Purchasing", "POS", "AI assistant", "Role-based login"],
+    "problem": "Two shops ran stock from memory and a notebook: nobody knew the last purchase price, discounts and VAT were worked out by hand, and a wrong entry was simply erased.",
+    "solution": "One system for both stores: every item in and out lands on a stock card, last purchase price with discount and VAT is calculated automatically, shopping suggestions come from min/max quantities, corrections are voided with a reason instead of deleted, and an AI assistant answers stock and report questions.",
+    "role": "The back office the business actually runs on — audit-proof, not a spreadsheet."
+  },
+  {
+    "slug": "vie-beauty-os",
+    "name": "Vié Beauty & Day Spa — Booking OS",
+    "sector": "Day spa system · Bondi Beach, Sydney",
+    "url": "https://vie-beauty-os.vercel.app/",
+    "client": false,
+    "stack": ["Live availability", "Therapist booking", "Client accounts", "Offers"],
+    "problem": "A spa loses bookings every time the phone rings mid-treatment, and has no idea which therapist, room or slot is actually free.",
+    "solution": "A full booking system behind a calm brand site: live slots per treatment with seats left, therapist profiles, offers, client accounts and a one-minute booking flow — the front desk becomes optional.",
+    "role": "Turns the website into the spa's front desk, open 24/7."
+  },
+  {
+    "slug": "halcyra-villas",
+    "name": "Halcyra Villas",
+    "sector": "Private villa resort · direct booking",
+    "url": "https://villa-site-tau.vercel.app/",
+    "client": false,
+    "stack": ["Availability check", "Direct booking", "Experiences", "Gallery"],
+    "problem": "Boutique villas hand 15–20% of every night to OTAs because their own site can't sell the stay or take a booking.",
+    "solution": "A cinematic site for nine private villas — the coast, experiences, gallery and FAQ — with availability checks and a reservation flow that books direct, commission-free.",
+    "role": "Moves bookings off Booking.com and back to the owner's margin."
+  },
+  {
     "slug": "lpm-pelita-kasih",
     "name": "LPM Pelita Kasih",
     "sector": "Social foundation & clinic · Yogyakarta",
